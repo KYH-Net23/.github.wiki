@@ -36,7 +36,8 @@ Sprintintervallen är satta till enveckorsperioder med kodgranskning innan kod s
 #### Projektstruktur
 Projektet ska utvecklas med mikrotjänster i åtanke. En preliminär översikt av systemet ritades upp.
 
-![[Pasted image 20241021150008.png]]
+<img src="https://kimmoprojectstorage.blob.core.windows.net/devlog/Pasted image 20241021150008.png" alt="mind map" />
+
 #### Frontend
 - React som frontendverktyg
 - Bootstrap eller Tailwind som stylingbibliotek
