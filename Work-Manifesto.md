@@ -111,7 +111,9 @@ The team will work agilely, with each member contributing their perspective.
 
 Discord is used as the primary communication platform.
 
-Absence reporting will take place in a dedicated text channel in the Discord server. Anyone unable to attend should report it before the daily morning meeting.
+> [!IMPORTANT]
+> - Absence reporting will take place in a dedicated text channel (#frånvaroanmälan) in the Discord server. 
+> - Anyone unable to attend should report it before the daily standup.
 
 ### Guidelines for Team Well-being
 
