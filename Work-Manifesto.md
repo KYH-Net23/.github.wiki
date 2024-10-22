@@ -118,7 +118,7 @@ Absence reporting will take place in a dedicated text channel in the Discord ser
 - Communication will be in Swedish.
 - Project documentation will be in English.
 - All members should be treated professionally.
-- If late to meetings, join with your microphone muted.
+- If you are late to meetings, join with your microphone muted.
 - Any conflicts should first be resolved between the involved parties through direct communication.
 
 > [!WARNING]
