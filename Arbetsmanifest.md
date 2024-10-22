@@ -1,82 +1,130 @@
-1. [Vision och Mål](#vision-och-mål)
-2. [Arbetsmetoder och Processer](#arbetsmetoder-och-processer)
-	1. [Arbetstider](#arbetstider)
+1. [Vision and Goals](#vision-and-goals)
+2. [Working Methods and Processes](#working-methods-and-processes)
+	1. [Working Hours](#working-hours)
 		1. [Daily Standup](#daily-standup)
-	2. [Processer](#processer)
-	3. [Utvecklingsverktyg](#utvecklingsverktyg)
-3. [Ansvar och roller](#ansvar-och-roller)
-4. [Kommunikationsplattform](#kommunikationsplattform)
-5. [Trivselregler](#trivselregler)
+	2. [Processes](#processes)
+	3. [Development Tools](#development-tools)
+3. [Responsibilities and Roles](#responsibilities-and-roles)
+4. [Communication Platform](#communication-platform)
+5. [Guidelines for Team Well-being](#guidelines-for-team-well-being)
+6. [Contribute to the Wiki](#contribute-to-the-wiki)
 
-## Vision och Mål
-**Vision:** Att skapa en ledande e-handelsplattform som ger både privatpersoner och företag en smidig och säker shoppingupplevelse, oavsett enhet eller plattform.
+## Vision and Goals
+**Vision:** To create a leading e-commerce platform that provides both individuals and businesses with a smooth and secure shopping experience, regardless of device or platform.
 
-**Mål:** Vår uppgift är att utveckla ett pålitligt och effektivt e-handelssystem som gör det enkelt för privatpersoner och företag att handla online.
+**Goals:** Our mission is to develop a reliable and efficient e-commerce system that makes online shopping easy for both individuals and businesses.
 
-## Arbetsmetoder och Processer
-### Arbetstider
-För arbetstider gäller 40 timmar i veckan. Arbete sker under vardagar där gruppen har möte med kund på onsdagar och fredagar.
-### Arbetsmetodik
-Projektet ska utföras agilt där varje dag börjar med en daily standup. Projektdokumentationen sker på engelska.
-#### Daily Standup
-- Start kl 09:00
-- Varaktighet ca 15 minuter
-- Mötet ska vara kortfattat och gruppmedlemmarna ska diskutera vad de har åstadkommit dagen innan och eventuella problem som har uppstått.
-### Processer
-Projektet inleds med en två veckor lång planeringsfas där projektstruktur bestäms och fokusområden identifieras. Innan programmeringsfasen inleds måndag 2024-10-04 ska gruppen ha ett längre möte. 
+## Working Methods and Processes
+### Working Hours
 
-Under programmeringsfasen tillämpas parprogrammering - gruppen ska därför delas in i arbetspar innan varje sprint. Efter en sprint finns det möjlighet att byta programmeringspartner.
+Working hours are set at 40 hours per week. Work takes place on weekdays, with client meetings scheduled on Wednesdays and Fridays.
 
-Sprintintervallen är satta till enveckorsperioder med kodgranskning innan kod ska sammanfogas.
-#### Sprint reviews
-- Ett längre möte hålls i slutet av varje sprint. Mötet ska ligga på max 1 timme där gruppen ska diskutera hur sprinten har gått och om något inte har hunnits med.
-### Utvecklingsverktyg
-- Github projects valdes som plattform för att skapa epics, user stories och tasks. 
-- Vissa i gruppen ville även arbeta med Jira för att få erfarenhet.
-#### Projektstruktur
-Projektet ska utvecklas med mikrotjänster i åtanke. En preliminär översikt av systemet ritades upp.
+### Working Methodology
 
+The project will be carried out using Agile methodology, with each day starting with a daily standup. 
+Project documentation will be done in English.
+> [!WARNING]
+> TBD - Missing a workflow chart
+
+### Daily Standup
+> [!NOTE]
+> - Start at 9:00 AM
+> - Duration: approximately 15 minutes    
+> - The meeting should be brief, with team members discussing what they accomplished the previous day and any issues that have arisen.    
+
+### Processes
+
+The project starts with a two-week planning phase where the project structure is defined, and focus areas are identified. Before the programming phase begins on Monday, October 4, 2024, the team will have a longer meeting.
+
+During the programming phase, pair programming will be applied, so the team will be divided into pairs before each sprint. After a sprint, there's an option to switch programming partners.
+
+Sprint intervals are set to one-week periods, with code reviews taking place before the code is merged.
+
+#### Sprint Reviews
+> [!NOTE]
+> - A longer meeting will be held at the end of each sprint.
+> - The meeting should last no more than 1 hour.
+> - The team will discuss sprint progress.
+> - The product owner will present new sprint goals.
+
+#### Development Tools
+- GitHub Projects was chosen as the platform to create epics, user stories, and tasks.
+- Some team members also wanted to use Jira to gain experience with it.
+> [!WARNING]
+> TBD - needs a guide for github projects
+
+#### Project Structure
+
+The project will be developed with microservices in mind. A preliminary system overview has been created.
 <img src="https://kimmoprojectstorage.blob.core.windows.net/devlog/Pasted image 20241021150008.png" alt="mind map" />
 
 #### Frontend
-- React som frontendverktyg
-- Bootstrap eller Tailwind som stylingbibliotek
-- Sidan ska designas enligt en designmall.
-##### Hosting för frontend
-- Vercel?
+- React as the frontend framework
+- Bootstrap or Tailwind as the styling library
+- The site will be designed according to a design template.
+- The design will be mobile first.
+
+#### Hosting for Frontend
+> [!WARNING]
+> TBD 
+> - Vercel?
+
 #### Backend
-- .NET som backendlösning
-##### Hosting för backend
-- Azure?
-- Privat?
-#### Databas
+- .NET as the backend solution
+
+#### Hosting for Backend
+> [!WARNING]
+> - Azure?
+> - Private?
+> TBD
+
+#### Database
 - Entity Framework Core
 - SQL Server, PHPMyAdmin
-- En privat databasserver
-#### Testning
-- ?
+- A private database server
 
-Kommunikation mellan de olika mikrotjänsterna ska ske med API:er.
+#### Testing
+> [!WARNING]
+> TBD
 
-## Ansvar och roller
+Communication between the different microservices will be done via APIs.
 
-Förslag lades fram om att låta olika personer variera roller veckovis. Initialt har gruppen valt dessa personer:
-- [Andrés Santana](https://github.com/Nant1ng) valdes till produktägare.
-- [William Gross](https://github.com/WILGROSS) valdes till ställföreträdande produktägare.
-- [Kimmo Ahola](https://github.com/KimmoKAhola) valdes till scrum master.
+#### Definition Of Done
+> [!WARNING]
+> TBD
 
-I övrigt ska gruppen arbeta agilt där varje enskild medlem får bidra med sitt perspektiv.
-## Kommunikationsplattform 
+#### User Story
+> [!WARNING]
+> TBD
 
-Discord används som den primära kommunikationsplattformen.
+## Responsibilities and Roles
 
-Frånvarorapportering sker i en dedikerad textkanal i discordservern. Personen som inte kan delta ska rapportera detta innan det dagliga morgonmötet.
+A proposal was made to rotate roles weekly. Initially, the group chose the following people:
+> [!IMPORTANT]
+> - [Andrés Santana](https://github.com/Nant1ng) was chosen as Product Owner.
+> - [William Gross](https://github.com/WILGROSS) was chosen as Secondary Product Owner.
+> - [Kimmo Ahola](https://github.com/KimmoKAhola) was chosen as Scrum Master.
 
-### Trivselregler
+The team will work agilely, with each member contributing their perspective.
 
-- Kommunikation sker på svenska.
-- Projektdokumentation sker på engelska.
-- Samtliga medlemmar ska behandlas professionellt.
-- Vid försening till möten ska man ansluta med avstängd mikrofon.
-- Vid eventuella konflikter ska dessa i första hand lösas mellan inblandade parter genom direktkommunikation.
-- I de fall där konflikter inte kan lösas mellan parterna kontaktas [Isabel Haataja](https://github.com/IsabelHaataja).
+## Communication Platform
+
+Discord is used as the primary communication platform.
+
+Absence reporting will take place in a dedicated text channel in the Discord server. Anyone unable to attend should report it before the daily morning meeting.
+
+### Guidelines for Team Well-being
+
+- Communication will be in Swedish.
+- Project documentation will be in English.
+- All members should be treated professionally.
+- If late to meetings, join with your microphone muted.
+- Any conflicts should first be resolved between the involved parties through direct communication.
+
+> [!WARNING]
+> If conflicts cannot be resolved, [Isabel Haataja](https://github.com/IsabelHaataja) should be contacted.
+
+## Contribute to the wiki
+
+> [!IMPORTANT]  
+> If you find anything that is missing or unclear in the wiki [you can create an issue and assign Kimmo Ahola here](https://github.com/KYH-Net23/.github/issues)
