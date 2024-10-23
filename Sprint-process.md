@@ -13,6 +13,7 @@ G --> A
 
 subgraph Monday
 A
+B
 end
  
 subgraph Sprint Activities
