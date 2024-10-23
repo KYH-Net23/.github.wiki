@@ -32,6 +32,7 @@ G
 end
 end
 
+
 style Monday fill:#5c5c5c,stroke:#333,stroke-width:4px
 style Thursday fill:#5c5c5c,stroke:#333,stroke-width:4px
 style Friday fill:#5c5c5c,stroke:#333,stroke-width:4px
