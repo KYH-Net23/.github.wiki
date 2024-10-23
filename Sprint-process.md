@@ -37,3 +37,10 @@ style Monday fill:#5c5c5c,stroke:#333,stroke-width:4px
 style Thursday fill:#5c5c5c,stroke:#333,stroke-width:4px
 style Friday fill:#5c5c5c,stroke:#333,stroke-width:4px
 ```
+
+## Flowchart Summary:
+> [!NOTE]
+> - Sprint planning and new sprints on mondays
+> - Daily standups at 09 and development work after
+> - Product owners refine the backlogs on thursdays to plan for the new sprint
+> - Sprint review & sprint retrospective on fridays before the weekend.
