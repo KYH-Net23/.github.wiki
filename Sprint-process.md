@@ -8,8 +8,9 @@ C --> D(Development Work)
 D --> |-- Developers --| F(Sprint Review) 
 D --> |--  Product Owners  --| E(Backlog Refinement for next sprint) 
 E --> F 
-F --> G(Sprint Retrospective) 
-G --> A 
+F --> G(Sprint Retrospective)
+G --> H(🎉🎉 Weekend 🎉🎉) 
+H --> A 
 
 subgraph Mondays
 A
