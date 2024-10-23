@@ -11,7 +11,7 @@ E --> F
 F --> G(Sprint Retrospective) 
 G --> A 
 
-subgraph Monday
+subgraph Mondays
 A
 B
 end
@@ -23,19 +23,19 @@ end
 
 subgraph " " 
 A
-subgraph Thursday
+subgraph Thursdays
 E
 end
-subgraph Friday
+subgraph Fridays
 F 
 G 
 end
 end
 
 
-style Monday fill:#5c5c5c,stroke:#333,stroke-width:4px
-style Thursday fill:#5c5c5c,stroke:#333,stroke-width:4px
-style Friday fill:#5c5c5c,stroke:#333,stroke-width:4px
+style Mondays fill:#5c5c5c,stroke:#333,stroke-width:4px
+style Thursdays fill:#5c5c5c,stroke:#333,stroke-width:4px
+style Fridays fill:#5c5c5c,stroke:#333,stroke-width:4px
 ```
 
 ## Flowchart Summary:
