@@ -5,8 +5,8 @@ graph TD
 A(Sprint Planning) --> B(A new sprint begins) 
 B --> C(Daily Standups) 
 C --> D(Development Work) 
-D --> |Developers| F(Sprint Review) 
-D --> |Product Owners| E(Backlog Refinement for next sprint) 
+D --> |-- Developers --| F(Sprint Review) 
+D --> |--  Product Owners  --| E(Backlog Refinement for next sprint) 
 E --> F 
 F --> G(Sprint Retrospective) 
 G --> A 
@@ -16,12 +16,12 @@ A
 B
 end
  
-subgraph Sprint Activities
+subgraph " "
 D 
 C 
 end 
 
-subgraph Scrum Events 
+subgraph " " 
 A
 subgraph Thursday
 E
