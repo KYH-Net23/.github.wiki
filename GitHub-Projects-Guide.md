@@ -75,8 +75,15 @@
 
 ### Task list item
 
+-[ ] 
+
 ### Headings
+
+\# A first-level heading
+\## A second-level heading
+\### A third-level heading
 
 ### Horizontal line
 
 ### Alerts
+
