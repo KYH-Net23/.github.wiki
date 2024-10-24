@@ -52,13 +52,23 @@
 - Click on an existing user story to open it.
 - Click edit.
 - To create a task write `- [ ] TaskText`. <br /> 
-  
-More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
 
 <details>
   <summary>GIF showing the process (click me)</summary>
   <img src="https://i.imgur.com/8oOvtEJ.gif" />
 </details>
+
+### Adding labels and assigning people to an issue
+- Open an issue, either from a board or the issues section.
+- Press on the cogwheel next to Assignees to see a list of people you can assign the issue to. You may also enter someone's username to search for them.
+- Press on the cogwheel next to Labels to see a list of labels that describes the issue. (for example, is it a bug? is it documentation) You may also search, add or edit any of the labels.
+
+<details>
+  <summary>GIF showing the process (click me)</summary>
+  <img src="https://i.imgur.com/J0hKwAo.gif" />
+</details>
+
+More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
 
 ## Linking a user story or issue to a repository
 - Click on the three dots "..." next to the user story.
