@@ -13,6 +13,10 @@
 - When choosing a template, on the left-hand side click on "board".
 - Give the project a name.
 - Click "Create project".
+<details>
+<summary>GIF showing the process (click me)</summary>
+<img src="https://i.imgur.com/YA3DPqf.gif" />
+</details>
 
 ### Renaming
 
