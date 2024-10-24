@@ -3,12 +3,12 @@
 2. [Basics](#basics)
     1. [Renaming columns](#renaming-columns)
     2. [Creating a user story](#creating-a-user-story)
+    3. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
 3. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
 	3. [Pull request and merging](#pull-request-and-merging)
-4. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
-5. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
+4. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
 
 ## Creating a board
 ### Creating the board
@@ -50,6 +50,18 @@
 <img src="https://i.imgur.com/AoACTia.gif" />
 </details>
 
+### Adding a task to a user story or issue
+- Click on an existing user story to open it.
+- Click edit.
+- To create a task write `- [ ] TaskText`. <br /> 
+  
+More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
+
+<details>
+  <summary>GIF showing the process (click me)</summary>
+  <img src="https://i.imgur.com/8oOvtEJ.gif" />
+</details>
+
 ## Creating a branch from a User Story
 ### Creating the branch
 - On the GitHub Project board, pick the user story (issue).
@@ -82,17 +94,7 @@
   <img src="https://i.imgur.com/pR5roXi.png" />
 </details>
 
-## Adding a task to a user story or issue
-- Click on an existing user story to open it.
-- Click edit.
-- To create a task write `- [ ] TaskText`. <br /> 
-  
-More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
 
-<details>
-  <summary>GIF showing the process (click me)</summary>
-  <img src="https://i.imgur.com/8oOvtEJ.gif" />
-</details>
 
 ## Linking a user story or issue to a repository
 - Click on the three dots "..." next to the user story.
