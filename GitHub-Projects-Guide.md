@@ -37,7 +37,7 @@
 <details>
   <summary>GIFs and images showing the process (click me)</summary>
   <h3>Creating the board</h3>
-  <img src="https://i.imgur.com/pRzQzou.gif" />
+  <img src="" />
   <h3>Creating the branch</h3>
   <img src="https://i.imgur.com/qRkcJ87.gif" />
   <h3>Fetching, pulling and pushing</h3>
