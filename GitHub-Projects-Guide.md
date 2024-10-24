@@ -24,11 +24,11 @@
 
 ### Renaming Columns
 - On your column you want to rename, press the ellipsis icon on the right.
-- Press the "Edit details" button
-- Rename your column
-- Choose a colour (optional)
-- Add a description (optional)
-- Click "Save"
+- Press the "Edit details" button.
+- Rename your column.
+- Choose a colour (optional).
+- Add a description (optional).
+- Click "Save".
 
 <details>
 <summary>GIF showing the process (click me)</summary>
@@ -36,6 +36,14 @@
 </details>
 
 ### Creating a user story 
+- Press the + icon at the bottom of a column.
+- Enter the name of your user story.
+- Press enter.
+
+<details>
+<summary>GIF showing the process (click me)</summary>
+<img src="https://i.imgur.com/AoACTia.gif" />
+</details>
 
 ## Creating a branch from a User Story
 ### Creating the branch
