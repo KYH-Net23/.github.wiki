@@ -1,10 +1,11 @@
 1. [Creating a board](#creating-a-board)
-2. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
+2. [Basics](#basics)
+3. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
 	3. [Pull request and merging](#pull-request-and-merging)
-3. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
-4. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
+4. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
+5. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
 
 ## Creating a board
 ### Creating the board
@@ -18,7 +19,10 @@
 <img src="https://i.imgur.com/YA3DPqf.gif" />
 </details>
 
+## Basics
+
 ### Renaming
+- 
 
 ### Creating a user story 
 
