@@ -16,7 +16,7 @@
 
 ### Renaming
 
-###Creating a user story 
+### Creating a user story 
 
 ## Creating a branch from a User Story
 ### Creating the branch
