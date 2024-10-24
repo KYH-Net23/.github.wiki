@@ -4,11 +4,11 @@
     1. [Renaming columns](#renaming-columns)
     2. [Creating a user story](#creating-a-user-story)
     3. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
-3. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
+3. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
+4. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
 	3. [Pull request and merging](#pull-request-and-merging)
-4. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
 
 ## Creating a board
 ### Creating the board
@@ -62,6 +62,16 @@ More info about markup: <a href="https://docs.github.com/en/get-started/writing-
   <img src="https://i.imgur.com/8oOvtEJ.gif" />
 </details>
 
+## Linking a user story or issue to a repository
+- Click on the three dots "..." next to the user story.
+- Click on "Convert to issue".
+- Select the repository you would like to set the issue to.
+- Click on the user story again to open the issue.
+<details>
+  <summary>GIF showing the process (click me)</summary>
+  <img src="https://i.imgur.com/Q0KpQBx.gif" />
+</details>
+
 ## Creating a branch from a User Story
 ### Creating the branch
 - On the GitHub Project board, pick the user story (issue).
@@ -92,16 +102,4 @@ More info about markup: <a href="https://docs.github.com/en/get-started/writing-
   <img src="https://i.imgur.com/ffajigy.gif" />
   <h3>User story is set to "Done"</h3>
   <img src="https://i.imgur.com/pR5roXi.png" />
-</details>
-
-
-
-## Linking a user story or issue to a repository
-- Click on the three dots "..." next to the user story.
-- Click on "Convert to issue".
-- Select the repository you would like to set the issue to.
-- Click on the user story again to open the issue.
-<details>
-  <summary>GIF showing the process (click me)</summary>
-  <img src="https://i.imgur.com/Q0KpQBx.gif" />
 </details>
