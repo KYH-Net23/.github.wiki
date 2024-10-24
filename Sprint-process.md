@@ -22,15 +22,13 @@ D
 C 
 end 
 
-subgraph " " 
-A
+
 subgraph Thursdays
 E
 end
 subgraph Fridays
 F 
 G 
-end
 end
 
 
