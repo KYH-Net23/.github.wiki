@@ -86,7 +86,9 @@
 - Click on an existing user story to open it.
 - Click edit.
 - To create a task write `- [ ] TaskText`. <br /> 
-  More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
+  
+More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
+
 <details>
   <summary>GIF showing the process (click me)</summary>
   <img src="https://i.imgur.com/8oOvtEJ.gif" />
