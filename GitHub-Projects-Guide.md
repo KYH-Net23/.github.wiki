@@ -1,4 +1,6 @@
 1. [Creating a board](#creating-a-board)
+       1. [Creating the board](#creating-the-board)
+
 2. [Basics](#basics)
 3. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
