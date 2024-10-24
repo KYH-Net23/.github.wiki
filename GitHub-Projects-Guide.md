@@ -1,6 +1,8 @@
 1. [Creating a board](#creating-a-board)
     1. [Creating the board](#creating-the-board)
 2. [Basics](#basics)
+    1. [Renaming columns](#renaming-columns)
+    2. [Creating a user story](#creating-a-user-story)
 3. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
