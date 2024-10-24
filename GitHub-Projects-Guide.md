@@ -1,5 +1,4 @@
 1. [Creating a board](#creating-a-board)
-        1. [Creating the board](#creating-the-board)
 2. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
@@ -7,6 +6,8 @@
 
 ## Creating a board
 ### Creating the board
+- Go to the "Projects" tab in your organization.
+- Click on "New Project"
 
 ## Creating a branch from a User Story
 ### Creating the branch
