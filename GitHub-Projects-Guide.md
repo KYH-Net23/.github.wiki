@@ -1,5 +1,5 @@
 1. [Creating a board](#creating-a-board)
-2. [Basics](#basics)
+2. [Handling boards and user stories](#handling-boards-and-user-stories)
     1. [Renaming columns](#renaming-columns)
     2. [Creating a user story](#creating-a-user-story)
     3. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
@@ -21,7 +21,7 @@
 <img src="https://i.imgur.com/YA3DPqf.gif" />
 </details>
 
-## Basics
+## Handling boards and user stories
 
 ### Renaming columns
 - On your column you want to rename, press the ellipsis icon on the right.
