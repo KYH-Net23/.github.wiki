@@ -9,7 +9,10 @@
 ## Creating a board
 ### Creating the board
 - Go to the "Projects" tab in your organization.
-- Click on "New Project"
+- Click on "New Project".
+- When choosing a template, on the left-hand side click on board.
+- Give the project a name.
+- Click "Create project".
 
 ## Creating a branch from a User Story
 ### Creating the branch
