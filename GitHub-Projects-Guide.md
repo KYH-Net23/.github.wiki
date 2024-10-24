@@ -6,6 +6,7 @@
 	3. [Pull request and merging](#pull-request-and-merging)
 4. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
 5. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
+6. [Some important markdowns](#some-important-markdowns)
 
 ## Creating a board
 ### Creating the board
