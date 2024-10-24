@@ -9,7 +9,6 @@
 	3. [Pull request and merging](#pull-request-and-merging)
 4. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
 5. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
-6. [Some important markdowns](#some-important-markdowns)
 
 ## Creating a board
 ### Creating the board
@@ -86,7 +85,8 @@
 ## Adding a task to a user story or issue
 - Click on an existing user story to open it.
 - Click edit.
-- To create a task write `- [ ] TaskText`
+- To create a task write `- [ ] TaskText`. <br /> 
+  More info about markup: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
 <details>
   <summary>GIF showing the process (click me)</summary>
   <img src="https://i.imgur.com/8oOvtEJ.gif" />
@@ -101,41 +101,3 @@
   <summary>GIF showing the process (click me)</summary>
   <img src="https://i.imgur.com/Q0KpQBx.gif" />
 </details>
-
-## Some important markdowns
-
-### Task list item
-
-\-[ ] 
-
-### Headings
-
-\# A first-level heading
-\## A second-level heading
-\### A third-level heading
-
-### Alerts
-
-\> [!NOTE]
-<br />
-\>Test Info
-
-\> [!TIP]
-<br />
-\>Test Tip
-
-\> [!IMPORTANT]
-<br />
-\>Test Important
-
-\> [!WARNING]
-<br />
-\>Test Warning
-
-\> [!CAUTION]
-<br />
-\>Test Caution
-<br />
-
-<a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
-
