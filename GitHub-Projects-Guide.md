@@ -22,8 +22,12 @@
 
 ## Basics
 
-### Renaming
-- 
+### Renaming Columns
+- On your column you want to rename, press the ellipsis icon on the right.
+- Press the "Edit details" button
+- Rename your column
+- Choose a colour (optional)
+- Click "Save"
 
 ### Creating a user story 
 
