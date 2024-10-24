@@ -78,9 +78,17 @@ More info about markup: <a href="https://docs.github.com/en/get-started/writing-
 - Press "Create branch" (make sure you have a branch source, like a main branch).
 - Copy the snippet and open CMD, Visual Studio Code or the IDE of your choice.
 ### Fetching, pulling and pushing
-- Open the terminal, make sure you are in the right directory. If not then do a "git pull GITURL" with GITURL being the url to the repository and a ".git" at the end of, for example: git pull https://github.com/KYH-Net23/testrepo.git
-- Paste the snippet into the terminal
-- Commit and push whenever you're done or want to update the branch.
+- **Visual Studio Code/Terminal**: 
+	- If you have not cloned the repository then: Open the terminal, enter `git clone GITURL`, `GITURL` being the url to the repository and a ".git" at the end of it. For example: `git clone https://github.com/KYH-Net23/testrepo.git`. Then finally pull the repository with `git pull`.
+	- Paste the snippet into the terminal. (`fetch` and `checkout`)
+	- Make sure you're on the correct branch, you can find the branch you're on at the bottom left of the visual studio window, or by typing `git branch` into the terminal.
+	- Commit `git commit -m "commit text" and push `git push` whenever you're done.
+- **Visual Studio**:
+	- If you have not cloned the repository then: Open Visual Studio and press "Clone a repository", enter the repo url you get from the repository by clicking on the green "Code" button OR press "Open with Visual Studio" to skip the extra steps.
+	- If you need to swap branches, press on the branch icon on the bottom right of the Visual Studio window (left of the repo icon with the repo name) and select the branch.
+	- Open "Git Changes" and press the "Pull" icon which is an arrow pointing down. Alternatively, you can press the "Git" tab on the top and press "Pull".
+	- Enter a commit message and press "Commit All and Push" when you're done.
+	- You might get a notification in Visual Studio asking if you want to make a pull request afterwards.
 ### Pull request and merging
 - When you're done and have pushed to your branch, open the repository on GitHub and you should see a button where you can compare and create a pull request. Click the button.
 - Edit and add titles and description as you see fit.
@@ -94,8 +102,17 @@ More info about markup: <a href="https://docs.github.com/en/get-started/writing-
   <summary>GIFs and images showing the process (click me)</summary>
   <h3>Creating the branch</h3>
   <img src="https://i.imgur.com/qRkcJ87.gif" />
-  <h3>Fetching, pulling and pushing</h3>
-  <img src="https://i.imgur.com/qfcw1V6.gif" />
+  <details>
+	<summary><h3>Fetching, pulling and pushing with VSC/Terminal (click me)</h3></summary>
+	<img src="https://i.imgur.com/qfcw1V6.gif" />
+  </details>
+  <details>
+	<summary><h3>Visual Studio cloning and pulling (click me)</h3></summary>
+	<img src="https://i.imgur.com/xNyVzpz.png" />
+	<img src="https://i.imgur.com/VjPr8Gc.gif" />
+	<h3>Swapping branch on Visual Studio</h3>
+	<img src="https://i.imgur.com/cUsDRBq.gif" />
+  </details>
   <h3>Pull request and merging</h3>
   <img src="https://i.imgur.com/ffajigy.gif" />
   <h3>User story is set to "Done"</h3>
