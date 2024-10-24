@@ -1,0 +1,38 @@
+1. [Creating a board](#creating-a-board)
+2. [Creating a branch from a User Story](#creating-a-branch-from-a-user-story)
+	1. [Creating the branch](#creating-the-branch)
+	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
+	3. [Pull request and merging](#pull-request-and-merging)
+
+
+## Creating a branch from a User Story
+### Creating the branch
+- On the GitHub Project board, pick the user story (issue).
+- On the right sidebar of the issue, click "Create a branch" under Development.
+- Make sure there aren't any special letters in the branch name (such as åäö).
+- Press create branch (make sure you have a branch source, like a main branch)
+- Copy the snippet and open CMD, Visual Studio Code or the IDE of your choice.
+### Fetching, pulling and pushing
+- Open the terminal, make sure you are in the right directory. If not then do a "git pull GITURL" with GITURL being the url to the repository and a ".git" at the end of, for example: git pull https://github.com/KYH-Net23/testrepo.git
+- Paste the snippet into the terminal
+- Commit and push whenever you're done or want to update the branch.
+### Pull request and merging
+- When you're done and have pushed to your branch, open the repository on GitHub and you should see a button where you can compare and create a pull request. Click the button.
+- Edit and add titles and description as you see fit.
+- Press Create pull request.
+- Wait for the system to check if there are no issues, if everything is okay, press merge.
+- Delete the branch if you want to.
+### Done
+- If you open the backlog board, you should see that the issue will be in the "Done" or "Completed" column.
+
+<details>
+  <summary>GIFs and images showing the process (click me)</summary>
+  <h4>Creating the branch</h4>
+  <img src="https://i.imgur.com/qRkcJ87.gif" />
+  <h4>Fetching, pulling and pushing</h4>
+  <img src="https://i.imgur.com/qfcw1V6.gif" />
+  <h4>Pull request and merging</h4>
+  <img src="https://i.imgur.com/ffajigy.gif" />
+  <h4>User story is set to "Done"</h4>
+  <img src="https://i.imgur.com/pR5roXi.png" />
+</details>
