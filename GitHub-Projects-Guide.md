@@ -1,5 +1,4 @@
 1. [Creating a board](#creating-a-board)
-    1. [Creating the board](#creating-the-board)
 2. [Basics](#basics)
     1. [Renaming columns](#renaming-columns)
     2. [Creating a user story](#creating-a-user-story)
@@ -11,7 +10,6 @@
 	3. [Pull request and merging](#pull-request-and-merging)
 
 ## Creating a board
-### Creating the board
 - Go to the "Projects" tab in your organization.
 - Click on "New Project".
 - When choosing a template, on the left-hand side click on "board".
