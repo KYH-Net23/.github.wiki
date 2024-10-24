@@ -26,7 +26,7 @@
 
 ## Basics
 
-### Renaming Columns
+### Renaming columns
 - On your column you want to rename, press the ellipsis icon on the right.
 - Press the "Edit details" button.
 - Rename your column.
