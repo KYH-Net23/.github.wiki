@@ -27,6 +27,7 @@
 - Press the "Edit details" button
 - Rename your column
 - Choose a colour (optional)
+- Add a description (optional)
 - Click "Save"
 
 ### Creating a user story 
