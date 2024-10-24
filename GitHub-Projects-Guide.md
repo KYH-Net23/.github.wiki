@@ -111,4 +111,7 @@
 \> [!CAUTION]
 <br />
 \>Test Caution
+<br />
+
+<a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Link to GitHub projects formatting</a>
 
