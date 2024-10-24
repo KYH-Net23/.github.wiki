@@ -70,3 +70,13 @@
   <summary>GIF showing the process (click me)</summary>
   <img src="https://i.imgur.com/Q0KpQBx.gif" />
 </details>
+
+## Some important markdowns
+
+### Task list item
+
+### Headings
+
+### Horizontal line
+
+### Alerts
