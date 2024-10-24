@@ -10,7 +10,7 @@
 - On the GitHub Project board, pick the user story (issue).
 - On the right sidebar of the issue, click "Create a branch" under Development.
 - Make sure there aren't any special letters in the branch name (such as åäö).
-- Press create branch (make sure you have a branch source, like a main branch)
+- Press "Create branch" (make sure you have a branch source, like a main branch).
 - Copy the snippet and open CMD, Visual Studio Code or the IDE of your choice.
 ### Fetching, pulling and pushing
 - Open the terminal, make sure you are in the right directory. If not then do a "git pull GITURL" with GITURL being the url to the repository and a ".git" at the end of, for example: git pull https://github.com/KYH-Net23/testrepo.git
@@ -27,12 +27,12 @@
 
 <details>
   <summary>GIFs and images showing the process (click me)</summary>
-  <h4>Creating the branch</h4>
+  <h3>Creating the branch</h3>
   <img src="https://i.imgur.com/qRkcJ87.gif" />
-  <h4>Fetching, pulling and pushing</h4>
+  <h3>Fetching, pulling and pushing</h3>
   <img src="https://i.imgur.com/qfcw1V6.gif" />
-  <h4>Pull request and merging</h4>
+  <h3>Pull request and merging</h3>
   <img src="https://i.imgur.com/ffajigy.gif" />
-  <h4>User story is set to "Done"</h4>
+  <h3>User story is set to "Done"</h3>
   <img src="https://i.imgur.com/pR5roXi.png" />
 </details>
