@@ -30,6 +30,11 @@
 - Add a description (optional)
 - Click "Save"
 
+<details>
+<summary>GIF showing the process (click me)</summary>
+<img src="https://i.imgur.com/BvoZOGC.gif" />
+</details>
+
 ### Creating a user story 
 
 ## Creating a branch from a User Story
