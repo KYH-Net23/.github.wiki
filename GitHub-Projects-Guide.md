@@ -90,24 +90,25 @@
 \## A second-level heading
 \### A third-level heading
 
-### Horizontal line
-
-\---
-
 ### Alerts
 
 \> [!NOTE]
+<br />
 \>Test Info
 
 \> [!TIP]
+<br />
 \>Test Tip
 
 \> [!IMPORTANT]
+<br />
 \>Test Important
 
 \> [!WARNING]
+<br />
 \>Test Warning
 
 \> [!CAUTION]
+<br />
 \>Test Caution
 
