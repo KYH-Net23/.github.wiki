@@ -14,6 +14,10 @@
 - Give the project a name.
 - Click "Create project".
 
+### Renaming
+
+###Creating a user story 
+
 ## Creating a branch from a User Story
 ### Creating the branch
 - On the GitHub Project board, pick the user story (issue).
