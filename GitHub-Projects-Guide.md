@@ -3,6 +3,8 @@
 	1. [Creating the branch](#creating-the-branch)
 	2. [Fetching, pulling and pushing](#fetching-pulling-and-pushing)
 	3. [Pull request and merging](#pull-request-and-merging)
+3. [Adding a task to a user story or issue](#adding-a-task-to-a-user-story-or-issue)
+4. [Linking a user story or issue to a repository](#linking-a-user-story-or-issue-to-a-repository)
 
 ## Creating a board
 ### Creating the board
@@ -41,4 +43,23 @@
   <img src="https://i.imgur.com/ffajigy.gif" />
   <h3>User story is set to "Done"</h3>
   <img src="https://i.imgur.com/pR5roXi.png" />
+</details>
+
+## Adding a task to a user story or issue
+- Click on an existing user story to open it.
+- Click edit.
+- To create a task write `- [ ] TaskText`
+<details>
+  <summary>GIF showing the process (click me)</summary>
+  <img src="https://i.imgur.com/8oOvtEJ.gif" />
+</details>
+
+## Linking a user story or issue to a repository
+- Click on the three dots "..." next to the user story.
+- Click on "Convert to issue".
+- Select the repository you would like to set the issue to.
+- Click on the user story again to open the issue.
+<details>
+  <summary>GIF showing the process (click me)</summary>
+  <img src="https://i.imgur.com/Q0KpQBx.gif" />
 </details>
