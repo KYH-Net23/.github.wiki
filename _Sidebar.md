@@ -2,4 +2,4 @@
    1. [[Work Manifesto]]
    2. [[Templates]]
    3. [[Sprint Process]]
-
+   4. [[GitHub Projects Guide]]
