@@ -75,7 +75,7 @@
 
 ### Task list item
 
--[] 
+\-[ ] 
 
 ### Headings
 
