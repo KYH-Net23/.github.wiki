@@ -17,6 +17,7 @@
 - Click "Create project".
 <details>
 <summary>GIF showing the process (click me)</summary>
+<h3>Creating the board</h3>
 <img src="https://i.imgur.com/YA3DPqf.gif" />
 </details>
 
@@ -32,6 +33,7 @@
 
 <details>
 <summary>GIF showing the process (click me)</summary>
+<h3>Renaming Columns</h3>
 <img src="https://i.imgur.com/BvoZOGC.gif" />
 </details>
 
@@ -42,6 +44,7 @@
 
 <details>
 <summary>GIF showing the process (click me)</summary>
+<h3>Creating a user story</h3>
 <img src="https://i.imgur.com/AoACTia.gif" />
 </details>
 
