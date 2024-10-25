@@ -5,6 +5,101 @@
 > Put info about sprints here
 > Also put info about pair programming here
 
+### Sprint process
+#### A flowchart for the weekly sprint process
+
+```mermaid
+graph TD 
+A(Sprint Planning) --> B(A new sprint begins) 
+B --> C(Daily Standups) 
+C --> D(Development Work) 
+D --> |-- Developers --| F(Sprint Review) 
+D --> |--  Product Owners  --| E(Backlog Refinement for next sprint) 
+E --> F 
+F --> G(Sprint Retrospective)
+G --> H(🎉🎉 Weekend 🎉🎉) 
+H --> A 
+
+subgraph Mondays
+A
+B
+end
+ 
+subgraph " "
+D 
+C 
+end 
+
+
+subgraph Thursdays
+E
+end
+subgraph Fridays
+F 
+G 
+end
+
+
+style Mondays fill:#5c5c5c,stroke:#333,stroke-width:4px
+style Thursdays fill:#5c5c5c,stroke:#333,stroke-width:4px
+style Fridays fill:#5c5c5c,stroke:#333,stroke-width:4px
+```
+
+#### Flowchart Summary:
+> [!NOTE]
+> - Sprint planning and new sprints on mondays
+> - Daily standups (max 15 min) at 09 and development work after
+> - Product owners refine the backlogs on thursdays to plan for the new sprint
+> - Sprint review (max 1 h) & sprint retrospective (max 1 h) on fridays before the weekend.
+
+### Sprint Planning
+#### **Meeting Template**
+
+- **Time & Place:** Monday 09:00. Discord
+- **Purpose:** The product owners present their vision for the current sprint. Developers can give feedback instantly on workload and prioritization.
+- **Note taking:** Scrum master
+- **Duration**: max 1 hour
+- **Meeting Breakdown**:
+    - **Backlog Review**: 15 minutes
+    - **Define Sprint Goal**: 15 minutes
+    - **Select Backlog Items & Estimation**: 30 minutes
+
+### Backlog Refinement
+
+> [!WARNING]
+> Only for product owners
+
+#### **Template**
+- **Time & Place:** Thursdays after the daily standup 
+- **Purpose:** Product owners discuss their vision for the product and will decide prioritization for the upcoming sprint.
+- **Duration**: 3-4 hours
+- **Breakdown**:
+    - The product owners will review and prioritize user stories for the upcoming sprint. 
+
+
+### Sprint Review
+#### **Meeting Template**
+
+- **Time & Place:** Friday after class. Remote workers needs to be available in discord when the review takes place.
+- **Note taking:** Product owners takes notes
+- **Purpose:** Receive feedback from developers and stakeholders. Discuss the product and vision and potential changes in priorities. Celebrate group accomplishments.
+- **Duration**: 30-60 minutes
+- **Meeting Breakdown**:
+    - **Demo of Completed Work**: 20-50 minutes
+    - **Wrap-Up:** 5-10 minutes
+
+### Sprint Retrospective
+#### Meeting Template
+
+- **Time & Place:** Takes place after the sprint review
+- **How:** Product owners create an anonymous google docs. Everybody gets to give their feedback based on the picture below.
+- **Note taking:** Scrum master
+- **Purpose:** To track improvement items and follow-ups for the next sprint. Capture what went well, what didn’t go well, and specific action items for improvement in the next sprint. See picture below
+- **Duration:** 30-60 minutes
+- **Meeting Breakdown:**
+    - Create a google docs and receive feedback from team.
+    
+
 ### Pair Programming
 
     Assessing Suitability of Pair Programming
