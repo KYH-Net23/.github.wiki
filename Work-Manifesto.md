@@ -1,20 +1,19 @@
 1. [Vision and Goals](#vision-and-goals)
-2. [Working Methods and Processes](#working-methods-and-processes)
-	1. [Working Hours](#working-hours)
-		1. [Daily Standup](#daily-standup)
-	2. [Processes](#processes)
-	3. [Development Tools](#development-tools)
-3. [Responsibilities and Roles](#responsibilities-and-roles)
-4. [Communication Platform](#communication-platform)
-5. [Guidelines for Team Well-being](#guidelines-for-team-well-being)
-6. [Contribute to the Wiki](#contribute-to-the-wiki)
+1. [Working Methods and Processes](#working-methods-and-processes)
+1. [Working Hours](#working-hours)
+1. [Work Processes](#work-processes)
+1. [Responsibilities and Roles](#responsibilities-and-roles)
+1. [Communication Platform](#communication-platform)
+1. [Guidelines for Team Well-being](#guidelines-for-team-well-being)
+1. [Contribute to the Wiki](#contribute-to-the-wiki)
 
 ## Vision and Goals
 **Vision:** To create a leading e-commerce platform that provides both individuals and businesses with a smooth and secure shopping experience, regardless of device or platform.
 
 **Goals:** Our mission is to develop a reliable and efficient e-commerce system that makes online shopping easy for both individuals and businesses.
 
-## Working Methods and Processes
+## Work rules
+
 ### Working Hours
 
 Working hours are set at 40 hours per week. Work takes place on weekdays, with client meetings scheduled on Wednesdays and Fridays.
@@ -32,6 +31,35 @@ Project documentation will be done in English.
 > - Duration: approximately 15 minutes    
 > - The meeting should be brief, with team members discussing what they accomplished the previous day and any issues that have arisen.    
 
+### Rules for remote work
+
+Communication:
+- Inform your team that you are working from home.
+- Notify the team on Discord in advance.
+- Find out what you need to do for the day.
+- Contribute feedback, thoughts, and ideas.
+- Let everyone share their views, and listen to them even if you disagree.
+
+Availability:
+- Be available during work hours through the communication tools used.
+- Try to respond on Discord if someone tries to contact you.
+- Reply to messages within a reasonable time.
+- Inform the team if there are times when you won’t be available.
+- Be active in group work and on Discord.
+- Participate in daily standups and other scheduled meetings.
+- If you are busy during regular work hours, make time to catch up on what you missed or didn’t finish that day, or at another time agreed upon with the team.
+
+Responsibility and Follow-up:
+- Take responsibility and follow up on your tasks. Report what you've done and ask questions if necessary.
+- Try to complete your tasks on time.
+- Be accountable, and make sure you know what your task is.
+- Report what you’ve done during the daily standups.
+- Notify the team if you encounter any issues.
+- Let the team know if you need help with a task.
+- Keep the team informed about the status of your activity.
+
+
+## Work Processes
 ### Processes
 
 The project starts with a two-week planning phase where the project structure is defined, and focus areas are identified. Before the programming phase begins on Monday, October 4, 2024, the team will have a longer meeting.
