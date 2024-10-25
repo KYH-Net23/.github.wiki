@@ -4,6 +4,85 @@
 > [!WARNING] 
 > Put info about sprints here
 > Also put info about pair programming here
+
+### Pair Programming
+
+    Assessing Suitability of Pair Programming
+    If both partners prefer working solo or face scheduling conflicts, they can agree that pair programming might not be the best method for them.
+
+    Comfort: If solo work is more productive, discuss the best approach.
+    Scheduling: If scheduling conflicts arise often, reassess the practicality of pairing.
+    Agreement: Partners can adjust their style, opting for solo work with regular check-ins.
+
+Why: Recognizing when pair programming isn't working helps maintain productivity and comfort.
+
+    Define Roles: Driver and Navigator
+    The Driver writes the code, focusing on implementation, while the Navigator reviews and gives feedback.
+
+    Driver: Stays focused on coding.
+    Navigator: Thinks ahead, providing feedback and suggestions.
+
+Why: This prevents tunnel vision, balancing productivity and quality.
+
+    Clear Communication
+    Maintain continuous, open communication, explaining thoughts and ideas while remaining open to feedback.
+
+    Active Listening: Listen carefully and respect input.
+    Constructive Criticism: Offer respectful feedback without taking it personally.
+    Questions: Ask questions to foster learning.
+
+Why: Clear communication reduces mistakes and enhances shared learning.
+
+    Switch Roles Regularly
+    Switching roles helps both partners gain experience and prevents burnout.
+
+    Comfort Zone: Switching challenges both partners to develop new skills.
+    Flow State: Avoid switching roles during productive moments.
+
+Why: Role switching balances skill development and maintains energy.
+
+    Shared Goals and Understanding
+    Ensure both partners agree on the task’s objectives before starting.
+
+    Task Breakdown: Split the task into manageable steps.
+    Techniques: Agree on coding techniques and tools.
+
+Why: Clear understanding reduces confusion and rework.
+
+    Focus on Quality Over Speed
+    The goal is to write clean, maintainable code, not just to finish quickly.
+
+    Code Review: Carefully review code together.
+    Alternative Solutions: Discuss and compare different approaches.
+
+Why: Prioritizing quality ensures robust, long-term code.
+
+    Take Regular Breaks
+    Short breaks help maintain energy and prevent burnout.
+
+    Pomodoro Technique: Use time management methods to balance work and rest.
+    Rest: Use breaks to clear your mind.
+
+Why: Regular breaks keep mental sharpness and boost creativity.
+
+    Reflection and Feedback
+    After each session, reflect on what went well and areas for improvement.
+
+    Celebrate Successes: Highlight good collaboration.
+    Address Challenges: Discuss what could be improved.
+    Plan for Improvement: Set small goals for the next session.
+
+Why: Continuous feedback helps refine the process and strengthen teamwork.
+
+    Handling Absence
+    If one partner is absent, follow these guidelines to keep progress on track:
+
+    Advance Notice: Communicate absences early to adjust schedules.
+    Individual Tasks: Work on minor tasks solo, but save major decisions for both.
+    Updates: Inform the absent partner of any progress.
+    Flexibility: Discuss alternative ways to collaborate if absences are frequent.
+
+Why: Managing absences ensures progress without leaving anyone behind.
 ### Working Methodology
 
 The project will be carried out using Agile methodology, with each day starting with a daily standup. 
