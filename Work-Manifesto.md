@@ -40,7 +40,7 @@ Sprint intervals are set to one-week periods, with code reviews taking place bef
 - GitHub Projects was chosen as the platform to create epics, user stories, and tasks.
 - Some team members also wanted to use Jira to gain experience with it.
 > [!WARNING]
-> TBD - needs a guide for github projects
+> See [[Github Projects Guide]]
 
 #### Project Structure
 
@@ -55,17 +55,15 @@ The project will be developed with microservices in mind. A preliminary system o
 
 #### Hosting for Frontend
 > [!WARNING]
-> TBD 
-> - Vercel?
+> - Vercel
+> - Localhost
 
 #### Backend
 - .NET as the backend solution
 
 #### Hosting for Backend
 > [!WARNING]
-> - Azure?
-> - Private?
-> TBD
+> - Azure
 
 #### Database
 - Entity Framework Core
@@ -80,11 +78,11 @@ Communication between the different microservices will be done via APIs.
 
 #### Definition Of Done
 > [!WARNING]
-> TBD
+> See [[Definition of done]]
 
 #### User Story
 > [!WARNING]
-> TBD
+> See [[Templates]]
 
 ## Responsibilities and Roles
 
